@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install S3 Code on an Apple Silicon Mac</title>
+<meta name="description" content="Install S3 Code on an Apple Silicon Mac. Connect your coding subscriptions and start your first project.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap"><a class="brand" href="index.html"><img src="mark.svg" width="32" height="32" alt="">S3 Code</a><nav aria-label="Main"><a href="index.html">Overview</a><a href="https://github.com/Synur-Tech/s3code-downloads">Releases ↗</a></nav></header>
+<main><div class="wrap">
+
+<section class="row hero download">
+<div>
+<span class="label">Stable / macOS</span>
+<h1>Install S3 Code<br><span>on your Mac.</span></h1>
+<a class="release" href="https://github.com/Synur-Tech/s3code-downloads/releases/download/v1.2.2/S3-Code-1.2.2-arm64.dmg"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Get S3 for Apple Silicon</a>
+<p class="note">macOS · v1.2.2 · Signed and notarized app</p>
+<section class="terminal" id="terminal" aria-label="Download via Terminal">
+<p>Or paste this command into Terminal to verify the download and save it in Downloads.</p>
+<div><code id="command">script=$(curl -qfsSL --proto '=https' https://synur-tech.github.io/s3code-downloads/install.sh) &amp;&amp; /bin/bash -c "$script"</code><button type="button" id="copy" hidden>Copy</button></div>
+<p id="copy-status" role="status">Select the command to copy it manually.</p>
+<p><a href="install.sh">Inspect the script</a> · <a href="https://github.com/Synur-Tech/s3code-downloads/releases/tag/v1.2.2">Release and checksum</a></p>
+</section>
+<script src="command.js" defer></script>
+</div>
+<div class="instructions">
+<h2>From disk image to first thread.</h2>
+<ol>
+<li><div>Download the Apple Silicon disk image using the button or Terminal command.</div></li>
+<li><div>Open the disk image. Drag <strong>S3 Code</strong> into <strong>Applications</strong> and launch it. In stable v1.2.2, the app is named <strong>S3 Code (Beta)</strong>.</div></li>
+<li><div>Sign in to a provider such as Codex or Claude Code, or choose <strong>Use a local model</strong>.</div></li>
+<li><div>Open a project folder on your Mac. Start a thread, pick a model and ask it to explain how to run the tests.</div></li>
+</ol>
+</div>
+</section>
+<aside class="credit">
+<p><a href="https://github.com/MiaAI-Lab">Mia</a> and the <a href="https://github.com/MiaAI-Lab/m3code">M3 Code community</a> brought local inference, hardware diagnostics and private remote access to the workspace.</p>
+<p><strong>S3 Code</strong> is an unofficial fork of <a href="https://github.com/pingdotgg/t3code">T3 Code</a>, maintained by Synur Tech.</p>
+</aside>
+<section class="row">
+<div><h2>Other platforms</h2><a class="install" href="index.html#workspace">See how to work across devices →</a></div>
+<div class="stack"><p><strong>Linux and Windows</strong><br>No public installers are available yet.</p>
+<p><strong>iOS</strong><br>The iPhone and iPad app is in TestFlight.</p>
+<p><strong>Already using T3 or M3?</strong><br>Install S3 alongside them. It stores its data separately in <code>~/.s3</code>. To update, download the new disk image here and replace the app.</p></div>
+</section>
+</div></main>
+<footer class="wrap"><a class="brand" href="index.html"><img src="mark.svg" width="32" height="32" alt="">S3 Code</a><p>Synur Tech maintains S3 Code independently. T3 Tools, Inc. does not maintain, sponsor or endorse this unofficial fork.</p><a href="LICENSE.txt">License</a><a href="https://github.com/Synur-Tech/s3code-downloads/releases">Releases ↗</a></footer>
+</body>
+</html>
