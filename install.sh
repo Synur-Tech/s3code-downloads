@@ -9,9 +9,9 @@ download_s3() {
     exit 1
   fi
 
-  name=S3-Code-1.3.1-arm64.dmg
-  checksum=bf9d1abcc11277b90ff51c0d77d4a95728e752ff9a4394c44565d75b5f17a882
-  url="https://github.com/Synur-Tech/s3code-downloads/releases/download/v1.3.1/$name"
+  name=S3-Code-1.5.0-arm64.dmg
+  checksum=fc0ae78582d1ead8aca05fee1abe652deb4bb1b7005f6399088fa8f38b948f24
+  url="https://github.com/Synur-Tech/s3code-downloads/releases/download/v1.5.0/$name"
   destination="$HOME/Downloads/$name"
   if [[ -e "$destination" || -L "$destination" ]]; then
     echo "Move the existing $destination before downloading again." >&2
