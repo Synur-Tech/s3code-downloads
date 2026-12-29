@@ -33,7 +33,7 @@
             <h1>Install S3 Code<br /><span>on your Mac.</span></h1>
             <a
               class="release"
-              href="https://github.com/Synur-Tech/s3code-downloads/releases/download/v1.5.0/S3-Code-1.5.0-arm64.dmg"
+              href="https://github.com/Synur-Tech/s3code-downloads/releases/download/v1.6.0/S3-Code-1.6.0-arm64.dmg"
               ><svg
                 aria-hidden="true"
                 width="20"
@@ -48,14 +48,14 @@
                 <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></svg
               >Get S3 for Apple Silicon</a
             >
-            <p class="note">macOS · v1.5.0 · Signed and notarized app</p>
+            <p class="note">macOS · v1.6.0 · Signed and notarized app</p>
             <section class="terminal" id="terminal" aria-label="Download via Terminal">
               <p>
                 Or paste this command into Terminal to verify the download and save it in Downloads.
               </p>
               <div>
                 <pre id="command">
-script=$(curl -qfsSL --proto '=https' https://synur-tech.github.io/s3code-downloads/install.sh) &amp;&amp; printf '%s\n' "$script" | shasum -a 256 -c &lt;(echo '97e6da0d2e4cf63fdeec22bfb3604b60348ff2a9e85e128846c1d0b786f6c609  -') &amp;&amp; /bin/bash -c "$script"</pre>
+script=$(curl -qfsSL --proto '=https' https://synur-tech.github.io/s3code-downloads/install.sh) &amp;&amp; printf '%s\n' "$script" | shasum -a 256 -c &lt;(echo '683b170c23f007ca5c48ba304fbf377d1b270687c9e51e17c621852295ee02bf  -') &amp;&amp; /bin/bash -c "$script"</pre>
                 <button type="button" id="copy" hidden>Copy</button>
               </div>
               <p id="copy-status" role="status">Select the command to copy it manually.</p>
@@ -64,7 +64,7 @@ script=$(curl -qfsSL --proto '=https' https://synur-tech.github.io/s3code-downlo
                   >Inspect the script</a
                 >
                 ·
-                <a href="https://github.com/Synur-Tech/s3code-downloads/releases/tag/v1.5.0"
+                <a href="https://github.com/Synur-Tech/s3code-downloads/releases/tag/v1.6.0"
                   >Release and checksum</a
                 >
               </p>
@@ -82,7 +82,7 @@ script=$(curl -qfsSL --proto '=https' https://synur-tech.github.io/s3code-downlo
               <li>
                 <div>
                   Open the disk image. Drag <strong>S3 Code</strong> into
-                  <strong>Applications</strong> and launch it. In stable v1.5.0, the app is named
+                  <strong>Applications</strong> and launch it. In stable v1.6.0, the app is named
                   <strong>S3 Code (Beta)</strong>.
                 </div>
               </li>
@@ -132,7 +132,7 @@ script=$(curl -qfsSL --proto '=https' https://synur-tech.github.io/s3code-downlo
               to Mixpanel’s EU endpoint.
             </p>
             <p id="compliance">
-              <strong>Provider terms &amp; compliance (v1.5.0+)</strong><br />S3 Code v1.5.0 runs
+              <strong>Provider terms &amp; compliance (v1.5.0+)</strong><br />S3 Code v1.5.0+ runs
               unmodified official provider CLIs and SDKs, caps personal Google Antigravity sign-in
               at one active account per host, blocks automatic usage-limit and account-block
               failover between multiple consumer OAuth accounts on the same provider, defaults
